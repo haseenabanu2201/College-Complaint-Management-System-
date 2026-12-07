@@ -32,7 +32,7 @@ The main objective of this project is to improve transparency, reduce the time r
 
 ## Project Folder Structure
 
-
+```text
 college-cms/
 ├── Makefile              Shortcuts: install, backend, frontend, test, seed
 ├── backend/
@@ -57,6 +57,7 @@ public/
     ├── hostel.jpg
     ├── lab.jpg
     ├── lecture.jpg
+```
     ├── library.jpg
     ├── quad.jpg
     ├── students.jpg
