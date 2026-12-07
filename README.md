@@ -29,3 +29,31 @@ The main objective of this project is to improve transparency, reduce the time r
 - Complaint priority management
 - Feedback and rating system
 - Complaint resolution reports
+
+ college-cms/
+├── Makefile
+├── backend/                 Django project
+│   ├── config/              settings, root URLs, WSGI/ASGI
+│   ├── accounts/            custom User model, JWT auth views, permissions, seed_demo command
+│   ├── complaints/          Complaint model, serializers, viewset, tests
+│   ├── manage.py
+│   └── requirements.txt
+└── frontend/                React + Vite app
+    ├── public/campus/       campus images
+    └── src/
+        ├── components/      Shell, ComplaintTable, StatusTracker, StatusPill, ...
+        ├── pages/           Login, Register, Student/Admin dashboards, complaint pages
+        ├── api.js           Axios instance with token refresh
+        └── auth.jsx         auth context
+
+public/
+└── campus/
+    ├── campus-hall.jpg
+    ├── hostel.jpg
+    ├── lab.jpg
+    ├── lecture.jpg
+    ├── library.jpg
+    ├── quad.jpg
+    ├── students.jpg
+    ├── tech.jpg
+    └── walkway.jpg
