@@ -32,63 +32,33 @@ The main objective of this project is to improve transparency, reduce the time r
 
 ## Project Folder Structure
 
-```text
+
 college-cms/
-│
-├── Makefile
-│
+├── Makefile              Shortcuts: install, backend, frontend, test, seed
 ├── backend/
-│   ├── config/
-│   │   ├── settings.py
-│   │   ├── urls.py
-│   │   └── wsgi/asgi
-│   │
-│   ├── accounts/
-│   │   ├── Custom User Model
-│   │   ├── JWT Authentication
-│   │   ├── Views
-│   │   ├── Permissions
-│   │   └── seed_demo command
-│   │
-│   ├── complaints/
-│   │   ├── Complaint Model
-│   │   ├── Serializers
-│   │   ├── Viewsets
-│   │   └── Tests
-│   │
+│   ├── config/           Django settings, URLs, WSGI/ASGI
+│   ├── accounts/         Custom User model, auth endpoints, permissions, seed_demo command
+│   ├── complaints/       Complaint model, serializers, viewset, tests
 │   ├── manage.py
 │   └── requirements.txt
-│
 └── frontend/
-    ├── public/
-    │   └── campus/
-    │       ├── campus-hall.jpg
-    │       ├── hostel.jpg
-    │       ├── lab.jpg
-    │       ├── lecture.jpg
-    │       ├── library.jpg
-    │       ├── quad.jpg
-    │       ├── students.jpg
-    │       ├── tech.jpg
-    │       └── walkway.jpg
-    │
-    └── src/
-        ├── components/
-        │   ├── Shell
-        │   ├── ComplaintTable
-        │   ├── StatusTracker
-        │   └── StatusPill
-        │
-        ├── pages/
-        │   ├── Login
-        │   ├── Register
-        │   ├── Student Dashboard
-        │   ├── Admin Dashboard
-        │   └── Complaint Pages
-        │
-        ├── api.js
-        │   └── Axios Instance with Token Refresh
-        │
-        └── auth.jsx
-            └── Authentication Context
-```
+    ├── src/
+    │   ├── pages/        Login, Register, dashboards, complaint list/detail/form
+    │   ├── components/   Shell, ComplaintTable, StatusTracker, StatusPill, etc.
+    │   ├── api.js        Axios client
+    │   └── auth.jsx      Auth context (login state, role handling)
+    ├── public/campus/    Campus images
+    ├── vite.config.js    Dev server on :5173, proxies /api to Django
+    └── package.json
+
+public/
+└── campus/
+    ├── campus-hall.jpg
+    ├── hostel.jpg
+    ├── lab.jpg
+    ├── lecture.jpg
+    ├── library.jpg
+    ├── quad.jpg
+    ├── students.jpg
+    ├── tech.jpg
+    └── walkway.jpg
