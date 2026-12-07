@@ -32,7 +32,7 @@ The main objective of this project is to improve transparency, reduce the time r
 
 ## Project Folder Structure
 
-```text
+
 college-cms/
 │
 ├── Makefile
@@ -91,4 +91,4 @@ college-cms/
         │
         └── auth.jsx
             └── Authentication Context
-```
+
