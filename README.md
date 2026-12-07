@@ -92,7 +92,3 @@ college-cms/
         └── auth.jsx
             └── Authentication Context
 ```
-    ├── quad.jpg
-    ├── students.jpg
-    ├── tech.jpg
-    └── walkway.jpg
